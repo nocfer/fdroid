@@ -1,0 +1,45 @@
+name: Publish
+# Every push to main rebuilds the signed index and publishes it on GitHub Pages.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with: { python-version: '3.13' }
+      - run: pip install fdroidserver==2.4.6
+      - run: ./check-signatures.sh
+      - name: Date each APK by its commit
+        run: |
+          for apk in repo/*.apk; do
+            touch -d "$(git log -1 --format=%cI -- "$apk")" "$apk"
+          done
+      - name: Signed index
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          FDROID_KEY_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          FDROID_KEYSTORE: ${{ runner.temp }}/fdroid.p12
+        run: |
+          trap 'rm -f "$FDROID_KEYSTORE"' EXIT
+          (umask 077; base64 -d <<< "$KEYSTORE_BASE64" > "$FDROID_KEYSTORE")
+          fdroid update --use-date-from-apk
+      - run: mkdir site && mv repo site/repo
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf  # v5.0.1
+        with: { path: site }
+      - id: pages
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346  # v5.0.1

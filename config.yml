@@ -1,0 +1,9 @@
+# No secrets here: the key and its password come from the environment.
+repo_url: https://nocfer.github.io/fdroid/repo
+repo_name: nocfer apps
+repo_description: Android apps by nocfer.
+repo_keyalias: fdroid
+keystore: {env: FDROID_KEYSTORE}
+keystorepass: {env: FDROID_KEY_PASSWORD}
+keypass: {env: FDROID_KEY_PASSWORD}
+keydname: CN=nocfer F-Droid repo

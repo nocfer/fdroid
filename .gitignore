@@ -1,0 +1,10 @@
+# The APKs and the metadata are the source. The workflow generates the rest.
+/repo/*
+!/repo/*.apk
+/archive/
+/tmp/
+/unsigned/
+*.p12
+*.jks
+password.txt
+.DS_Store
