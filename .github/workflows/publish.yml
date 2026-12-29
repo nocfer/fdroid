@@ -24,7 +24,6 @@ jobs:
         with: { python-version: '3.13' }
       - run: pip install fdroidserver==2.4.6
       - run: ./check-signatures.sh
-      - run: python list-versions.py
       - name: Date each APK by its commit
         run: |
           for apk in repo/*.apk; do
@@ -35,6 +34,7 @@ jobs:
         run: |
           for file in metadata/*.yml; do
             app=$(basename "$file" .yml)
+            ls repo/"$app"_*.apk > /dev/null 2>&1 || continue      # not released yet
             printf '\nBuilds:\n' >> "$file"
             ls repo/"$app"_*.apk | sed -E 's/.*_([0-9]+)\.apk$/\1/' | sort -n | while read -r code; do
               printf "  - versionName: '%s'\n    versionCode: %s\n" "$code" "$code" >> "$file"
