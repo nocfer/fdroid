@@ -19,4 +19,4 @@ PWO is a workout tracker for people who train with programs. Choose the exercise
 - Save a backup file and restore it on another phone. Photos and videos are not included.
 - Android's own backup, if it is on, may copy your training data to your Google account.
 
-Weights are in kilograms. The app is in English and needs Android 13 or later.
+Weights are in kilograms. The app is in English and Italian, and needs Android 13 or later.

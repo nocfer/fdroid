@@ -19,4 +19,4 @@ PWO è un diario di allenamento per chi segue dei programmi. Scegli una volta so
 - Salvi un file di backup e lo ripristini su un altro telefono. Foto e video non sono inclusi.
 - Il backup di Android, se attivo, può copiare i dati degli allenamenti nel tuo account Google.
 
-I pesi sono in chilogrammi. L'app è in inglese e richiede Android 13 o successivo.
+I pesi sono in chilogrammi. L'app è in italiano e in inglese e richiede Android 13 o successivo.

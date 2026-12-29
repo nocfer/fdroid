@@ -1,0 +1,3 @@
+- PWO is now in Italian too, with all 5,632 catalogue exercises and their instructions. It follows your phone's language, or choose one for PWO in Android's settings.
+- Search the catalogue in Italian or English.
+- Change the order of a program's exercises: edit it, then drag them by the handle.
