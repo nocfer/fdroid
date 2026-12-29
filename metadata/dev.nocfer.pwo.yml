@@ -1,0 +1,11 @@
+Categories:
+  - Sports & Health
+License: Unknown
+AuthorName: nocfer
+SourceCode: https://github.com/nocfer/pwo
+IssueTracker: https://github.com/nocfer/pwo/issues
+AntiFeatures:
+  NonFreeDep:
+    en-US: Scanning a program's QR code uses Google's code scanner, which needs Google Play services. Everything else works without it.
+    it: La lettura del codice QR di un programma usa lo scanner di Google, che richiede Google Play Services. Tutto il resto funziona senza.
+AllowedAPKSigningKeys: 795124cba86190658631d519f4c237f5c40b0d68cca54a30b0af00d6324f3bf3

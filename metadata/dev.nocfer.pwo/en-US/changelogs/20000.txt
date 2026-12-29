@@ -1,0 +1,4 @@
+PWO, rebuilt from scratch for Android.
+- A more reliable rest alert, with buttons to add time or skip.
+- New design and smoother animations.
+- Coming from the old app? Save a backup there, then restore it in Profile. Photos and videos are not included.

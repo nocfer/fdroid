@@ -1,0 +1,22 @@
+PWO is a workout tracker for people who train with programs. Choose the exercises, sets and rest once. Then every workout is a tap away.
+
+<b>During the workout</b>
+- Log each set with one tap. The weight and reps of last time are already there.
+- The rest starts by itself. An alarm tells you when it is over, even with the phone locked.
+- Add, skip or correct a set at any time.
+- Warm-ups, timed holds, and different reps and rest for each set.
+
+<b>Afterwards</b>
+- Your records, week by week progress, and a chart for each exercise.
+- A 12-week map of how often you train.
+
+<b>Your exercises</b>
+- Add a photo or a short video to remember how an exercise is done.
+- Share a program with a friend as a QR code.
+
+<b>Your data</b>
+- No account and no server. Your training stays on your phone.
+- Save a backup file and restore it on another phone. Photos and videos are not included.
+- Android's own backup, if it is on, may copy your training data to your Google account.
+
+Weights are in kilograms. The app is in English and needs Android 13 or later.

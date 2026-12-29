@@ -1,0 +1,4 @@
+PWO, riscritta da zero per Android.
+- Avviso di fine recupero più affidabile, con pulsanti per aggiungere tempo o saltare.
+- Nuovo design e animazioni più fluide.
+- Vieni dalla vecchia app? Salva lì un backup e ripristinalo da Profile. Foto e video non sono inclusi.

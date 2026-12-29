@@ -1,0 +1,22 @@
+PWO è un diario di allenamento per chi segue dei programmi. Scegli una volta sola esercizi, serie e recuperi. Poi ogni allenamento parte con un tocco.
+
+<b>Durante l'allenamento</b>
+- Segni ogni serie con un tocco. Peso e ripetizioni dell'ultima volta sono già lì.
+- Il recupero parte da solo. Una sveglia ti avvisa quando finisce, anche a telefono bloccato.
+- Puoi aggiungere, saltare o correggere una serie in qualsiasi momento.
+- Riscaldamento, tenute a tempo, ripetizioni e recuperi diversi per ogni serie.
+
+<b>Dopo</b>
+- I tuoi record, i progressi settimana per settimana e un grafico per ogni esercizio.
+- Una mappa di 12 settimane che mostra quanto spesso ti alleni.
+
+<b>I tuoi esercizi</b>
+- Aggiungi una foto o un breve video per ricordare come si esegue un esercizio.
+- Condividi un programma con un amico tramite codice QR.
+
+<b>I tuoi dati</b>
+- Nessun account e nessun server. I tuoi allenamenti restano sul telefono.
+- Salvi un file di backup e lo ripristini su un altro telefono. Foto e video non sono inclusi.
+- Il backup di Android, se attivo, può copiare i dati degli allenamenti nel tuo account Google.
+
+I pesi sono in chilogrammi. L'app è in inglese e richiede Android 13 o successivo.
