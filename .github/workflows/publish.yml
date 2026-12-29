@@ -24,7 +24,7 @@ jobs:
         with: { python-version: '3.13' }
       - run: pip install fdroidserver==2.4.6
       - run: ./check-signatures.sh
-      - run: ./list-versions.sh
+      - run: python list-versions.py
       - name: Date each APK by its commit
         run: |
           for apk in repo/*.apk; do
