@@ -1,4 +1,4 @@
-# nocfer apps
+# <img src="icon.png" width="40" alt=""> NF Lab
 
 An F-Droid repository for my Android apps. In F-Droid, open Settings > Repositories, tap + and add:
 
@@ -17,3 +17,7 @@ Texts and pictures for the listing are in `metadata/<application id>/<language>/
 1. Here, add `metadata/<application id>.yml` with its `AllowedAPKSigningKeys`, and the listing.
 2. In the app, read the version and the key from `APP_VERSION`, `APP_KEYSTORE`, `APP_KEY_ALIAS` and `APP_KEY_PASSWORD`.
 3. In the app, add a release workflow that calls `release-app.yml`, and the secrets `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD` and `FDROID_DEPLOY_KEY` (a deploy key with write access to this repository).
+
+## Logo
+
+The robot is based on the Android robot, which is reproduced or modified from work created and shared by Google and used according to terms described in the [Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/).
