@@ -1,0 +1,3 @@
+- The notification now follows your whole workout: the set to log, then the rest with a progress bar.
+- Pause the rest, add 15 seconds or skip it, right from the notification.
+- A new, louder sound when the rest is over.

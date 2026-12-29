@@ -1,0 +1,3 @@
+- La notifica ora segue tutto l'allenamento: la serie da segnare, poi il recupero con una barra di avanzamento.
+- Metti in pausa il recupero, aggiungi 15 secondi o saltalo, direttamente dalla notifica.
+- Un nuovo suono, più forte, quando il recupero finisce.
