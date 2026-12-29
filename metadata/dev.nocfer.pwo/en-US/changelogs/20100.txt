@@ -1,3 +1,4 @@
-- The notification now follows your whole workout: the set to log, then the rest with a progress bar.
-- Pause the rest, add 15 seconds or skip it, right from the notification.
+- Fixed: the app could close on every start if one of your programs had never been done.
+- New exercise catalogue: over 5,000 exercises with instructions, in English, to add to your programs.
+- The notification now follows your whole workout: the set to log, then the rest with a progress bar. Pause the rest, add 15 seconds or skip it from there.
 - A new, louder sound when the rest is over.

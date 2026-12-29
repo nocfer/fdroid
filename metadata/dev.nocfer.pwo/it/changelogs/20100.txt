@@ -1,3 +1,4 @@
-- La notifica ora segue tutto l'allenamento: la serie da segnare, poi il recupero con una barra di avanzamento.
-- Metti in pausa il recupero, aggiungi 15 secondi o saltalo, direttamente dalla notifica.
+- Corretto: l'app poteva chiudersi a ogni avvio se uno dei tuoi programmi non era mai stato usato.
+- Nuovo catalogo: oltre 5.000 esercizi con istruzioni, in inglese, da aggiungere ai tuoi programmi.
+- La notifica segue tutto l'allenamento: la serie da segnare, poi il recupero con una barra di avanzamento. Da lì puoi metterlo in pausa, aggiungere 15 secondi o saltarlo.
 - Un nuovo suono, più forte, quando il recupero finisce.
