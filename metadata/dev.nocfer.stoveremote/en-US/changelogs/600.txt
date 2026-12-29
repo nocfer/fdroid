@@ -1,0 +1,2 @@
+• Warns you when the stove lights again by itself after being turned off.
+• The alarm advice now follows the stove's manual.

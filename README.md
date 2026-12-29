@@ -12,3 +12,5 @@ https://nocfer.github.io/fdroid/repo?fingerprint=83AAF0152D2424A4209AF6FA27CC2A9
 2. Push to `main`. The workflow checks the APK's signature, signs the index and publishes it.
 
 A new app also needs `metadata/<application id>.yml` with its `AllowedAPKSigningKeys`.
+
+Texts and pictures for the listing are in `metadata/<application id>/<language>/`. For each update, add what's new as `changelogs/<version code>.txt`.

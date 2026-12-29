@@ -1,0 +1,1 @@
+Control an MCZ Maestro pellet stove over its own Wi-Fi

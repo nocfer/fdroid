@@ -1,0 +1,5 @@
+Comanda una stufa a pellet MCZ Maestro di prima generazione tramite il Wi-Fi della stufa stessa. Senza account, cloud o server.
+
+ATTENZIONE: è un apparecchio a combustione. Resta vicino alla stufa quando usi l'app e tieni sempre a portata di mano i comandi della stufa.
+
+L'app non è ufficiale e non è collegata a MCZ. Su una stufa vera (firmware 1.10.11) funzionano la lettura dello stato, la temperatura desiderata, l'accensione e lo spegnimento. Modalità, potenza, ventole, eco, timer settimanale, orologio, suoni e ricette non sono ancora confermati. Disattivando i suoni, la stufa potrebbe non suonare nemmeno in caso di allarme.

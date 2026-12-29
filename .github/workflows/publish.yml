@@ -29,6 +29,16 @@ jobs:
           for apk in repo/*.apk; do
             touch -d "$(git log -1 --format=%cI -- "$apk")" "$apk"
           done
+      - name: List the versions of each app
+        # fdroid reads changelogs/<version code>.txt only for the versions listed here.
+        run: |
+          for file in metadata/*.yml; do
+            app=$(basename "$file" .yml)
+            printf '\nBuilds:\n' >> "$file"
+            ls repo/"$app"_*.apk | sed -E 's/.*_([0-9]+)\.apk$/\1/' | sort -n | while read -r code; do
+              printf "  - versionName: '%s'\n    versionCode: %s\n" "$code" "$code" >> "$file"
+            done
+          done
       - name: Signed index
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}

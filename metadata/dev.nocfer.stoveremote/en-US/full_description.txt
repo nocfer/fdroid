@@ -1,0 +1,5 @@
+Controls a first-generation MCZ Maestro pellet stove over the stove's own Wi-Fi. No account, cloud or server.
+
+WARNING: this is a combustion appliance. Stay near the stove when you use the app, and keep the stove's own controls available.
+
+This app is unofficial and not affiliated with MCZ. On a real stove (firmware 1.10.11), reading the status, setting the target temperature and turning the stove on and off are confirmed to work. Mode, power, fans, eco, weekly timer, clock, sounds and recipes are not confirmed. The sounds switch may also silence alarms.
