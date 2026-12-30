@@ -1,0 +1,5 @@
+- L'allenamento non finisce più da solo: dopo l'ultima serie scegli se terminarlo, continuare o scartarlo.
+- Hai fatto ripetizioni diverse? Alla fine PWO ti propone di aggiornare il programma.
+- A corpo libero vedi le ripetizioni, non 0 kg, e contano anche i record di ripetizioni.
+- La notifica live mostra sempre la prossima serie, anche dopo una correzione.
+- Passaggi tra le schermate più fluidi.

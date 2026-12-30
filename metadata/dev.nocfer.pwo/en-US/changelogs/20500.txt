@@ -1,0 +1,5 @@
+- A workout no longer ends by itself: after the last set, choose to end it, keep going or discard it.
+- Did different reps? PWO offers to update the program at the end.
+- At bodyweight you see your reps, not 0 kg, and rep records are celebrated too.
+- The live notification always shows the next set, even after you correct one.
+- Smoother screen changes.
