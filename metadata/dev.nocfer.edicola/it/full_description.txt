@@ -1,0 +1,20 @@
+Edicola è un'edicola sul telefono. Attivi le testate che ti interessano e l'app ne scarica gli articoli, così li leggi quando vuoi, anche senza connessione.
+
+<b>Le tue testate</b>
+- Trenta tra cui scegliere, italiane e britanniche, ordinate per paese e argomento.
+- Ne manca una? Incolla l'indirizzo del sito e l'app cerca il suo feed.
+
+<b>Lettura</b>
+- Tutte le notizie in una sola schermata, dalle più recenti, con le foto o in un elenco compatto.
+- Una testata alla volta, come storie da scorrere con un tocco.
+- Articoli interi con le immagini, senza pubblicità né finestre che coprono il testo.
+- Salvi gli articoli da tenere. Gli altri si cancellano dopo un po', con i limiti che scegli tu.
+
+<b>Cosa non fa</b>
+- Non aggira gli abbonamenti. Se un sito mostra solo poche righe, vedi quelle e il link alla pagina.
+
+<b>I tuoi dati</b>
+- Nessun account, nessun server e nessun tracciamento. Quello che leggi resta sul telefono.
+- L'app contatta solo le testate che scegli e i siti che ospitano le loro immagini.
+
+L'app è in italiano e in inglese e richiede Android 13 o successivo.

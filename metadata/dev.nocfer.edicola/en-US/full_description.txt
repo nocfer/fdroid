@@ -1,0 +1,20 @@
+Edicola is a newsstand on your phone. Switch on the publications you like, and the app fetches their articles so you can read them later, even with no connection. <i>Edicola</i> is Italian for newsstand.
+
+<b>Your publications</b>
+- Thirty to choose from, Italian and British, sorted by country and subject.
+- Is one missing? Paste its address and the app looks for its feed.
+
+<b>Reading</b>
+- All the news on one screen, newest first, as a feed with pictures or as a compact list.
+- One publication at a time, as a story you tap through.
+- Whole articles with their pictures, and without adverts or overlays.
+- Save the articles you want to keep. The others are removed after a while, and you choose the limits.
+
+<b>What it does not do</b>
+- It does not get past paywalls. When a site shows only a few lines, you see those and a link to the page.
+
+<b>Your data</b>
+- No account, no server and no tracking. What you read stays on your phone.
+- The app contacts only the publications you choose and the sites that hold their pictures.
+
+The app is in English and Italian, and needs Android 13 or later.
