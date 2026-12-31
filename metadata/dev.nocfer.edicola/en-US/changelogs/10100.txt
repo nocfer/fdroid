@@ -1,0 +1,8 @@
+- New look, and you choose the colour.
+- New icon.
+- Newspapers: search by name, with yours in their own list.
+- Simpler settings and plainer words.
+- Swipe down on Today to get the news. The app no longer downloads on its own in the background.
+- Smaller pictures: less data and less space.
+- Works better on small phones, tablets and foldables.
+- Smoother scrolling and fixes.

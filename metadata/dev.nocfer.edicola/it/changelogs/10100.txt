@@ -1,0 +1,8 @@
+- Nuovo aspetto, e il colore lo scegli tu.
+- Nuova icona.
+- Giornali: li cerchi per nome, e i tuoi hanno una lista a parte.
+- Impostazioni più semplici e parole più chiare.
+- In Oggi scorri verso il basso per scaricare le notizie. L'app non scarica più da sola in background.
+- Immagini più leggere: meno dati e meno spazio.
+- Funziona meglio su telefoni piccoli, tablet e pieghevoli.
+- Scorrimento più fluido e correzioni.
